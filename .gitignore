@@ -1,0 +1,73 @@
+# Dependências
+node_modules/
+package-lock.json
+yarn.lock
+
+# Ambiente
+.env
+.env.local
+.env.*.local
+.env.development
+.env.test
+.env.production
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+lerna-debug.log*
+
+# Temporários
+tmp/
+temp/
+*.tmp
+*.temp
+.cache/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Editores
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Testes
+coverage/
+.nyc_output/
+*.lcov
+
+# Build
+dist/
+build/
+out/
+
+# WordPress (instalação local)
+wordpress/
+wp-content/
+wp-admin/
+wp-includes/
+
+# Backups
+*.backup
+*.bak
+*.old
+*.orig
+*.save
+
+# Configuração sensível
+config.json
+secrets.json
+auth.json
+
+# Node.js
+.node_repl_history
+.eslintcache
+.parcel-cache
+next-env.d.ts

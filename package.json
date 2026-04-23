@@ -1,0 +1,31 @@
+{
+  "name": "wp-auto-publisher",
+  "version": "1.0.0",
+  "description": "Automated WordPress publishing with Groq content generation and WP-CLI.",
+  "type": "commonjs",
+  "main": "src/cli.js",
+  "bin": {
+    "wp-auto-publisher": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "help": "node src/cli.js --help",
+    "generate": "node src/cli.js generate",
+    "publish": "node src/cli.js publish"
+  },
+  "keywords": [
+    "wordpress",
+    "wp-cli",
+    "groq",
+    "seo",
+    "content-generation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  }
+}
